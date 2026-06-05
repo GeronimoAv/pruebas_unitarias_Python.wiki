@@ -31,3 +31,13 @@ class Q_EVALUAR(Q_PERSONA):
 [test_q_persona.py-test_credit_approv](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/86d5e8890cb22378eab5c2af46da347fdd479dfe/tests/test_q_persona.py#L12-L15)
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/db75d548-04f8-42d5-80d3-f8707cbacc66" />
+
+### REED
+
+se realiza la logica que al momento de estar incompleta va a fallar para poder realizar una refactorizacion del codigo
+
+se realizo la siguiente modificacion en el codigo
+
+[Q_EVALUAR_F_EVALUAR_TIPO_PRESTAMO](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/0482a4679da6d1d409e2759d32f944ed4227336c/src/domain/service/Q_EVALUAR.py#L14-L17)
+
+
