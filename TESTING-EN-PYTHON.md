@@ -40,4 +40,15 @@ se realizo la siguiente modificacion en el codigo
 
 [Q_EVALUAR_F_EVALUAR_TIPO_PRESTAMO](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/0482a4679da6d1d409e2759d32f944ed4227336c/src/domain/service/Q_EVALUAR.py#L14-L17)
 
+para el anterior cambio se realizo las siguientes pruebas
+
+[test_q_person-test_loan_tipe](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/0482a4679da6d1d409e2759d32f944ed4227336c/tests/test_q_persona.py#L17-L20)
+
+y se tiene como resultado lo siguiente
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/fc9718eb-6586-42af-a199-c344a15b3d2b" />
+
+## REFACTOR
+
+se realiza la refactorizacion del codigo para que se pueda ejecutar la prueba anteriormente mostrada [Prueba](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/0482a4679da6d1d409e2759d32f944ed4227336c/tests/test_q_persona.py#L17-L20)
 
