@@ -87,3 +87,26 @@ para tener en cuenta cada una de las puebas se realizaron los siguientes cambios
 [tests_finales](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/6964face081492c1181b6b11f43f6bdd08ea719f/tests/test_q_persona.py#L37-L55)
 
 <img width="2540" height="286" alt="imagen" src="https://github.com/user-attachments/assets/4f298630-5911-4166-b163-320af95ba944" />
+
+#covertura
+
+para poder agilizar las cosas se creo un archivo poml en donde estan las dependencias necesarias entre las que se encuentran coverage.py
+
+entonces para correr el programa lo unico que toca hacer es crear la imagen y correr el contenedor
+
+```cli
+docker build -t mi_proyecto .
+```
+
+```cli
+docker run mi_proyecto pytest
+```
+se tiene como resultado lo siguiente
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/d4aed155-d2d8-40b5-aa1d-0bd35323c359" />
+
+
+tambien se crea un archivo html con la informacion que se guarda en htmlcov/class_index.html
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/7771430a-b4fa-45c4-8443-84cc53ae2169" />
+
