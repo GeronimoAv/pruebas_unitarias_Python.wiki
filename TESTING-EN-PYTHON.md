@@ -29,5 +29,5 @@ class Q_EVALUAR(Q_PERSONA):
 ```
 
 [tests/test_q_persona.py](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/pruebas/tests/test_q_persona.py#13)
-https://github.com/GeronimoAv/pruebas_unitarias_Python/commits?author=GeronimoAv
+
 <img alt="imagen" src="https://github.com/user-attachments/assets/db75d548-04f8-42d5-80d3-f8707cbacc66" />
