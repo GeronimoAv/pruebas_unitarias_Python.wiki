@@ -1,6 +1,22 @@
 ## estructura del proyecto
 
 ```cli
+├── Dockerfile
+├── README.md
+├── prubas
+├── pyproject.toml
+├── scripts
+├── src
+│   └── domain
+│       ├── model
+│       │   ├── E_PRESTAMO.py
+│       │   ├── E_TIPO_PRESTAMO.py
+│       │   └── Q_PERSONA.py
+│       └── service
+│           └── Q_EVALUAR.py
+└── tests
+    ├── domain
+    └── test_q_persona.py
 ```
 
 ## CONTEXTO
