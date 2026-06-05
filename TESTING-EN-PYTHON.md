@@ -28,6 +28,6 @@ class Q_EVALUAR(Q_PERSONA):
             return E_PRESTAMO.RECHAZADO
 ```
 
-[test_q_persona.py-test_credit_approv](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/pruebas/tests/test_q_persona.py#13)
+[test_q_persona.py-test_credit_approv](https://github.com/GeronimoAv/pruebas_unitarias_Python/blob/86d5e8890cb22378eab5c2af46da347fdd479dfe/tests/test_q_persona.py#L12-L15)
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/db75d548-04f8-42d5-80d3-f8707cbacc66" />
